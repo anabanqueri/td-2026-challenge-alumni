@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: frontend-td-service
+  name: frontend-app-td-service
 spec:
   type: LoadBalancer
   selector:
